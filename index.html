@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Грузчики в Самаре: квартирные и офисные переезды, погрузка, разгрузка, подъем мебели и техники. Быстрый выезд по городу."
+    />
+    <title>Грузчики Самара — переезды, погрузка и разгрузка</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Главная навигация">
+        <a class="logo" href="#top" aria-label="Грузчики Самара">
+          <span class="logo__mark">ГС</span>
+          <span>Грузчики Самара</span>
+        </a>
+        <div class="nav__links">
+          <a href="#services">Услуги</a>
+          <a href="#prices">Цены</a>
+          <a href="#process">Как работаем</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+        <a class="nav__phone" href="tel:+78469999999">+7 (846) 999-99-99</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero__content">
+          <p class="eyebrow">Работаем по Самаре и области · 24/7</p>
+          <h1>Надежные грузчики для переездов, погрузки и разгрузки в Самаре</h1>
+          <p class="hero__lead">
+            Аккуратно переносим мебель, бытовую технику, стройматериалы и офисное
+            оборудование. Приедем от 60 минут, рассчитаем стоимость заранее и
+            закрепим персонального бригадира.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="tel:+78469999999">Позвонить сейчас</a>
+            <a class="button button--ghost" href="#prices">Смотреть цены</a>
+          </div>
+          <div class="hero__stats" aria-label="Преимущества">
+            <div>
+              <strong>60 мин</strong>
+              <span>средний выезд</span>
+            </div>
+            <div>
+              <strong>от 450 ₽</strong>
+              <span>час работы</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>без выходных</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__card" aria-label="Онлайн заявка">
+          <span class="card-badge">Свободные бригады сегодня</span>
+          <h2>Рассчитайте переезд за 2 минуты</h2>
+          <p>Оставьте заявку — уточним объем работ, адреса и количество грузчиков.</p>
+          <form class="request-form">
+            <label>
+              Имя
+              <input type="text" placeholder="Алексей" />
+            </label>
+            <label>
+              Телефон
+              <input type="tel" placeholder="+7 (___) ___-__-__" />
+            </label>
+            <label>
+              Что нужно перевезти?
+              <textarea placeholder="Например: 2-комнатная квартира, нужен разбор шкафа"></textarea>
+            </label>
+            <button class="button button--primary" type="submit">Получить расчет</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section trust-strip" aria-label="Гарантии">
+        <div><span>✓</span> Договор и фиксированная смета</div>
+        <div><span>✓</span> Аккуратная упаковка и перенос</div>
+        <div><span>✓</span> Опытные бригады без посредников</div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section__heading">
+          <p class="eyebrow">Услуги</p>
+          <h2>Закроем любую задачу с грузчиками</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="service-card">
+            <span class="service-card__icon">🏠</span>
+            <h3>Квартирные переезды</h3>
+            <p>Разборка мебели, упаковка, перенос, погрузка в машину и расстановка на новом адресе.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon">🏢</span>
+            <h3>Офисные переезды</h3>
+            <p>Перевозим рабочие места, архивы, сейфы, оргтехнику и складские остатки без простоя.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon">📦</span>
+            <h3>Погрузка и разгрузка</h3>
+            <p>Поможем с фурами, контейнерами, стройматериалами, маркетплейсами и складскими работами.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-card__icon">🛠️</span>
+            <h3>Такелаж и сборка</h3>
+            <p>Подъем тяжелой техники, пианино, сейфов, демонтаж и сборка корпусной мебели.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section prices" id="prices">
+        <div class="section__heading">
+          <p class="eyebrow">Стоимость</p>
+          <h2>Прозрачные цены без скрытых доплат</h2>
+        </div>
+        <div class="price-table" role="table" aria-label="Цены на услуги грузчиков">
+          <div class="price-row price-row--head" role="row">
+            <span>Услуга</span>
+            <span>Цена</span>
+            <span>Минимальный заказ</span>
+          </div>
+          <div class="price-row" role="row">
+            <span>Грузчик на час</span>
+            <strong>от 450 ₽/час</strong>
+            <span>2 часа</span>
+          </div>
+          <div class="price-row" role="row">
+            <span>Квартирный переезд</span>
+            <strong>от 2 900 ₽</strong>
+            <span>по объему</span>
+          </div>
+          <div class="price-row" role="row">
+            <span>Разгрузка фуры</span>
+            <strong>от 500 ₽/час</strong>
+            <span>3 часа</span>
+          </div>
+          <div class="price-row" role="row">
+            <span>Такелажные работы</span>
+            <strong>от 1 200 ₽</strong>
+            <span>по весу</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="section__heading">
+          <p class="eyebrow">Процесс</p>
+          <h2>Организуем работу без лишних звонков</h2>
+        </div>
+        <ol class="steps">
+          <li><strong>Заявка</strong><span>Вы описываете задачу, адрес и удобное время.</span></li>
+          <li><strong>Расчет</strong><span>Называем цену и подбираем количество грузчиков.</span></li>
+          <li><strong>Выезд</strong><span>Бригада приезжает с ремнями, тележками и упаковкой.</span></li>
+          <li><strong>Оплата</strong><span>Принимаете работу и оплачиваете удобным способом.</span></li>
+        </ol>
+      </section>
+
+      <section class="section cta" id="contacts">
+        <div>
+          <p class="eyebrow">Контакты</p>
+          <h2>Нужны грузчики в Самаре сегодня?</h2>
+          <p>Позвоните — диспетчер быстро рассчитает стоимость и забронирует бригаду.</p>
+        </div>
+        <div class="cta__contacts">
+          <a class="phone-large" href="tel:+78469999999">+7 (846) 999-99-99</a>
+          <span>Самара, выезд во все районы города</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Грузчики Самара</span>
+      <span>Переезды · Погрузка · Разгрузка · Такелаж</span>
+    </footer>
+  </body>
+</html>
